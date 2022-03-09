@@ -1,10 +1,10 @@
-## General fixes and utilities for windows (file attached to this message)
+# General fixes and utilities for windows (file attached to this message)
 Includes sfc , dism , chkdsk , a debloater , internet related fixes , boot to bios , win 10 desktop right click menu on win 11 disk management and hevc image extension download
 Update since last version
 -Some bug fixes with arp cache in networking and further changes to the boot to bios option
 
 
-## How to update just about anything on your PC
+# How to update just about anything on your PC
 https://github.com/NeweggTechie/Update-Drivers-Firmware 
 
 
@@ -18,7 +18,7 @@ https://www.microsoft.com/software-download/windows11
 
 
 
-## Steps to create bootable Windows installer from Mac/Linux:
+# Steps to create bootable Windows installer from Mac/Linux:
 Grab latest install .iso file
 Rename the install.iso to install.img
 Wipe partition table of your USB using gparted (Linux) or Diskutil (Mac)
@@ -29,10 +29,10 @@ Run this command, replacing the "if" and "of" path and disk path to the ones mat
 Reboot, and the USB should show up as a bootable device 
 
 
-## Nice tool for making a multi-boot usb
+# Nice tool for making a multi-boot usb
 https://www.ventoy.net/en/download.html
 Rufus is a great tool for flashing a single os onto a drive
 https://rufus.ie/en/
 
-## Nice tool for finding windows registration key
+# Nice tool for finding windows registration key
 https://www.magicaljellybean.com/keyfinder/
