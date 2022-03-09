@@ -5,7 +5,8 @@ Update since last version
 
 
 # How to update just about anything on your PC
-https://github.com/NeweggTechie/Update-Drivers-Firmware 
+I have a guide at https://github.com/NeweggTechie/Update-Drivers-Firmware.
+Alternatively, use [this batch file](https://github.com/NeweggTechie/Update-Drivers-Firmware/releases/download/Script/Driver.Update.and.Install.V5.bat)
 
 
 # Windows Download links
