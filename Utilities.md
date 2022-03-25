@@ -39,9 +39,9 @@ https://rufus.ie/en/
 https://www.magicaljellybean.com/keyfinder/
 
 # Windows Subsystem For Android build with google play services
+MAKING A NEW BUILD AND HENCE DOWNLOAD LINK HAS BEEN REMOVED
 Download and extract the folder inside to any location and follow the install instructions below
 
-https://drive.google.com/file/d/1UoIB9sIFCtOcjH7Qv0GhmXC_HVcn1VYx/view?usp=sharing
 
 Change Drive:\ to location of the wsa folder and run the in admin powershell. 
 
