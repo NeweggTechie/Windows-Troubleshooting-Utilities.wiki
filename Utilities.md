@@ -35,6 +35,8 @@ https://www.ventoy.net/en/download.html
 Rufus is a great tool for flashing a single os onto a drive  
 https://rufus.ie/en/
 
+# Make a windows bootable usb install flash drive using an android phone (Thanks to [~𝕽𝖊𝖔𝖗𝖝𝖎𝖘𝖙~ on discord](~𝕽𝖊𝖔𝖗𝖝𝖎𝖘𝖙~#0785) for the guide)
+
 # Nice tool for finding windows registration key
 https://www.magicaljellybean.com/keyfinder/
 
