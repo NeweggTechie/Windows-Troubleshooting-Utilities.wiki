@@ -35,7 +35,7 @@ https://www.ventoy.net/en/download.html
 Rufus is a great tool for flashing a single os onto a drive  
 https://rufus.ie/en/
 
-# Make a windows bootable usb install flash drive using an android phone (Thanks to [~𝕽𝖊𝖔𝖗𝖝𝖎𝖘𝖙~ on discord]((https://discordapp.com/users/913267599779971133) for the guide)
+# Make a windows bootable usb install flash drive using an android phone (Thanks to [~𝕽𝖊𝖔𝖗𝖝𝖎𝖘𝖙~ on discord](https://discordapp.com/users/913267599779971133) for the guide)
 You will need an OTG capable flash drive or use an OTG adapter with a regular USB Flash drive with at least 8gb storage.
 
 -------
