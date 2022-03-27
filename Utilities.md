@@ -42,7 +42,7 @@ You will need an OTG capable flash drive or use an OTG adapter with a regular US
 
 STEP 1: Download Ventoy through the Play Store
 
-!["1"] (https://github.com/NeweggTechie/Windows-Troubleshooting/compare/Image-Uploads?expand=1#diff-a34c387420bded270eef260a14cdf70098d5e764a288d43d0bb6695d7b8a7889)
+!["1"](https://github.com/NeweggTechie/Windows-Troubleshooting/compare/Image-Uploads?expand=1#diff-a34c387420bded270eef260a14cdf70098d5e764a288d43d0bb6695d7b8a7889)
 
 
 -------
