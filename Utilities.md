@@ -17,6 +17,9 @@ https://www.microsoft.com/en-in/software-download/windows10
 ## Windows 11 download link
 https://www.microsoft.com/software-download/windows11
 
+# Ram cleaner script using microsofts Rammap app
+Download rammap from [here](https://live.sysinternals.com/RAMMap.exe) and paste it to your c drive (C:\). NOT IN ANY FOLDER, directly the c drive.
+Download the batch script from [here](https://github.com/NeweggTechie/Windows-Troubleshooting/releases/download/rammap/Rammap.bat) and run whenever necessary. (this file can be run from any location)
 
 
 # Steps to create bootable Windows installer from Mac/Linux:
@@ -34,6 +37,36 @@ Reboot, and the USB should show up as a bootable device
 https://www.ventoy.net/en/download.html  
 Rufus is a great tool for flashing a single os onto a drive  
 https://rufus.ie/en/
+
+# Nice tool for finding windows registration key
+https://www.magicaljellybean.com/keyfinder/
+
+# Windows Subsystem For Android build with google play services
+MAKING A NEW BUILD AND HENCE DOWNLOAD LINK HAS BEEN REMOVED
+Download and extract the folder inside to any location and follow the install instructions below
+
+
+Change Drive:\ to location of the wsa folder and run the in admin powershell. 
+
+`Add-AppxPackage -Register Drive:\WSA\AppxManifest.xml`
+
+Remember to disable share diagnostic data
+
+Make sure previous install of windows subsystem for android is uninstalled and that developer mode is enabled in Settings app->Privacy and security->For developers
+
+Also ensure that you have Virtual Machine Platform enabled in the "Turn windows features on or off" app
+
+## For trouble with signing into the play store follow these steps
+-Download platform tools from https://developer.android.com/studio/releases/platform-tools  
+-Extract to any location and open command prompt in that directory (use cd drive:\path\folder-name  
+-Start WSA by clicking the button next to files in the wsa app and enable developer mode in wsa app  
+-Copy the IP address that it shows just under the developer mode toggle  
+-Now go to the command prompt and type in adb connect and the ip address that you just copied (command will look something like adb connect 127.0.0.1:58526)  
+-Type in adb shell and hit enter  
+-Type in su and hit enter  
+-Type in setenforce 0 and hit enter  
+-Restart WSA (or ur pc) and try again  
+
 
 # Make a windows bootable usb install flash drive using an android phone (Thanks to [~𝕽𝖊𝖔𝖗𝖝𝖎𝖘𝖙~ on discord](https://discordapp.com/users/913267599779971133) for the guide) 
 
@@ -97,34 +130,4 @@ https://rufus.ie/en/
 ![15](https://github.com/NeweggTechie/Windows-Troubleshooting/blob/main/15.jpeg) 
 
 
-
 ## STEP 10: When Ventoy is finished copying the files over you can remove the USB Flash Drive. You now have a Bootable USB Flash Drive to install an Operating System on your PC! 
-
-# Nice tool for finding windows registration key
-https://www.magicaljellybean.com/keyfinder/
-
-# Windows Subsystem For Android build with google play services
-MAKING A NEW BUILD AND HENCE DOWNLOAD LINK HAS BEEN REMOVED
-Download and extract the folder inside to any location and follow the install instructions below
-
-
-Change Drive:\ to location of the wsa folder and run the in admin powershell. 
-
-`Add-AppxPackage -Register Drive:\WSA\AppxManifest.xml`
-
-Remember to disable share diagnostic data
-
-Make sure previous install of windows subsystem for android is uninstalled and that developer mode is enabled in Settings app->Privacy and security->For developers
-
-Also ensure that you have Virtual Machine Platform enabled in the "Turn windows features on or off" app
-
-## For trouble with signing into the play store follow these steps
--Download platform tools from https://developer.android.com/studio/releases/platform-tools  
--Extract to any location and open command prompt in that directory (use cd drive:\path\folder-name  
--Start WSA by clicking the button next to files in the wsa app and enable developer mode in wsa app  
--Copy the IP address that it shows just under the developer mode toggle  
--Now go to the command prompt and type in adb connect and the ip address that you just copied (command will look something like adb connect 127.0.0.1:58526)  
--Type in adb shell and hit enter  
--Type in su and hit enter  
--Type in setenforce 0 and hit enter  
--Restart WSA (or ur pc) and try again  
