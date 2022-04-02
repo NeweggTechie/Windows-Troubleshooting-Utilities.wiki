@@ -4,9 +4,11 @@ Simply double click to launch, accept admin prompt and then select the option vi
 Can be downloaded from the releases or [this link](https://github.com/NeweggTechie/Windows-Troubleshooting/releases/download/Utilities/Windows.Utilities.and.Fixes.V11.bat).
 
 
+
 # How to update just about anything on your PC
 I have a guide at https://github.com/NeweggTechie/Update-Drivers-Firmware.
 Alternatively, use [this batch file](https://github.com/NeweggTechie/Update-Drivers-Firmware/releases/download/Script/Driver.Update.and.Install.V5.bat)
+
 
 
 # Windows Download links
@@ -17,9 +19,13 @@ https://www.microsoft.com/en-in/software-download/windows10
 ## Windows 11 download link
 https://www.microsoft.com/software-download/windows11
 
+
+
 # Ram cleaner script using microsofts Rammap app
 Download rammap from [here](https://live.sysinternals.com/RAMMap.exe) and paste it to your c drive (C:\). NOT IN ANY FOLDER, directly the c drive.
 Download the batch script from [here](https://github.com/NeweggTechie/Windows-Troubleshooting/releases/download/rammap/Rammap.bat) and run whenever necessary. (this file can be run from any location)
+
+
 
 
 # Steps to create bootable Windows installer from Mac/Linux:
@@ -33,10 +39,13 @@ Run this command, replacing the "if" and "of" path and disk path to the ones mat
 Reboot, and the USB should show up as a bootable device 
 
 
+
 # Nice tool for making a multi-boot usb (Multiple OS installers on a single usb drive)
 https://www.ventoy.net/en/download.html  
 Rufus is a great tool for flashing a single os onto a drive  
 https://rufus.ie/en/
+
+
 
 # Nice tool for finding windows registration key
 https://www.magicaljellybean.com/keyfinder/
@@ -66,6 +75,8 @@ Also ensure that you have Virtual Machine Platform enabled in the "Turn windows 
 -Type in su and hit enter  
 -Type in setenforce 0 and hit enter  
 -Restart WSA (or ur pc) and try again  
+
+
 
 
 # Make a windows bootable usb install flash drive using an android phone (Thanks to [~𝕽𝖊𝖔𝖗𝖝𝖎𝖘𝖙~ on discord](https://discordapp.com/users/913267599779971133) for the guide) 
