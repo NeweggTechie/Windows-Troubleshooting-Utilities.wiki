@@ -16,7 +16,7 @@ Can be downloaded [here](https://github.com/NeweggTechie/Windows-Troubleshooting
 
 # [Useful tools for creating OS install usbs](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Useful-tools-for-creating-OS-install-usbs)
 
-# Tool for finding windows registration key [here](https://www.magicaljellybean.com/keyfinder/)
+# [Tool for finding windows registration key here](https://www.magicaljellybean.com/keyfinder/)
 
 # [Windows Subsystem For Android build with google play services](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Windows-Subsystem-For-Android-build-with-google-play-services)
 
