@@ -5,9 +5,9 @@ Can be downloaded [here](https://github.com/NeweggTechie/Windows-Troubleshooting
 
 # Windows Download links
 
-### Windows 10 download [link](https://www.microsoft.com/en-in/software-download/windows10)
+### [Windows 10 download link](https://www.microsoft.com/en-in/software-download/windows10)
 
-### Windows 11 download [link](https://www.microsoft.com/software-download/windows11)
+### [Windows 11 download link](https://www.microsoft.com/software-download/windows11)
 
 
 # [Ram cleaner script using microsofts Rammap app](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Ram-cleaner-script-using-microsofts-Rammap-app)
