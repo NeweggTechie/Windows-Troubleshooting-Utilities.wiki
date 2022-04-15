@@ -4,4 +4,7 @@ Simply double click to launch, accept admin prompt and then select the option vi
 Can be downloaded from the releases or [this link](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/tag/v12).
 
 # Graphics Driver Reinstall
-Pato has a great guide here - https://github.com/NeweggTechie/Graphics-cards/wiki/How-to-use-DDU
+Pato has a [great guide here](https://github.com/NeweggTechie/Graphics-cards/wiki/How-to-use-DDU)
+
+# How to use TM5
+[Guide here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/How-To-Download-And-Use-TM5)
