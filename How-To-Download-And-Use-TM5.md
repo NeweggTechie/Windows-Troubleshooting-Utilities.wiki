@@ -1,4 +1,4 @@
-# 1)   Download TM5 from [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/TM5/TestMem5.rar).
+# 1)   Download TM5 from [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/TM5/TestMem5.zip).
 # 2)   Extract folder to anywhere using winrar/7zip or any other unarchiver
 # 3)   Launch TM5.exe from extracted folder.
 # 4)   By default, the program should use the Extreme1 @anta777 config (seen in the bottom left as soon as u start program). If it doesnt use Extreme1 @anta777 config, do the following steps.
