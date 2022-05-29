@@ -25,7 +25,8 @@
 
 # Install Windows
 
-### SOME TIPS - Do NOT connect the internet to the pc you are installing windows on at all. If it has internet access during install, you will get a significantly more bloated operationg system(tons of useless apps that slow down the pc) and you will lose the ability to create a local account(your profile on the PC will be tied to your MS account). Also unplug all drives that arent the drive you want to install to and the usb installer. This makes it easier later.
+### SOME TIPS 
+### Do NOT connect the internet to the pc you are installing windows on at all. If it has internet access during install, you will get a significantly more bloated operationg system(tons of useless apps that slow down the pc) and you will lose the ability to create a local account(your profile on the PC will be tied to your MS account). Also unplug all drives that arent the drive you want to install to and the usb installer. This makes it easier later.
 
 ## 1) Insert usb drive into the pc you will be installing windows to. Boot to the usb drive using the bios (f2/f12/del,etc. Refer to motherboard manual for details as to what key your board uses to boots to bios).
 
@@ -49,4 +50,4 @@
 ## 8) Once it reboots, it will ask you for some things like region, keyboard layout, second keyboard layout(optional), Network(my recommendation is still to not connect to network as it will install a lot of bloatware. Click I dont have internet on the bottom left instead and then on the next screen, continue with limited setup also on the bottom left). After this it will ask for profile name and password.(it can ask for security questions as well) After you input these, itll show a screen saying "Choose Privacy Settings For Your Device". UNCHECK EVERY ONE. Hit accept. Choose not now for cortana menu. Thats it! You should boot into windows after the installer finishes some last steps.
 
 ### OPTIONAL STEP  
-Run a debloater. This will uninstall some junk microsoft forces onto you anyway even with internet disconnected. There is a good debloater on the utilites and fixes batch file found [HERE](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/tag/v12). It will be under Utilities->Debloater.
+### Run a debloater. This will uninstall some junk microsoft forces onto you anyway even with internet disconnected. There is a good debloater on the utilites and fixes batch file found [HERE](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/tag/v12). It will be under Utilities->Debloater.
