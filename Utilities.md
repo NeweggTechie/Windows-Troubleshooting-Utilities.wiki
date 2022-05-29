@@ -12,6 +12,8 @@ Can be downloaded [here](https://github.com/NeweggTechie/Windows-Troubleshooting
 
 # [Ram cleaner script using microsofts Rammap app](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Ram-cleaner-script-using-microsofts-Rammap-app)
 
+# [Create windows bootable and install instructions](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Create-A-Windows-Bootable-And-Install-Windows-10-11)
+
 # [How to create bootable Windows installer from Mac/Linux or Android](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Steps-to-create-bootable-Windows-installer-from-Mac,Linux-or-Android)
 
 # [Useful tools for creating OS install usbs](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Useful-tools-for-creating-OS-install-usbs)
