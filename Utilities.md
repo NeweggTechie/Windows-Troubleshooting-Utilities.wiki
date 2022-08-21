@@ -12,7 +12,7 @@ Can be downloaded [here](https://github.com/NeweggTechie/Windows-Troubleshooting
 
 # [Ram cleaner script using microsofts Rammap app](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Ram-cleaner-script-using-microsofts-Rammap-app)
 
-#[Automate Ram Cleaner with Microsoft RamMap](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/How-To-Automate-Ram-Cleaner-with-Microsoft-RamMap)
+# [Automate Ram Cleaner with Microsoft RamMap](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/How-To-Automate-Ram-Cleaner-with-Microsoft-RamMap)
 
 # [Create windows bootable and install instructions](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/wiki/Create-A-Windows-Bootable-And-Install-Windows-10-11)
 
