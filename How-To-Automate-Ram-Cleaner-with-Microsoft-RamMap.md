@@ -1,4 +1,4 @@
-* Put Clean_Ram.bat in any folder, download [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Clean_Ram.BAT)
+* Put Clean_Ram.bat in any folder, download [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Clean_Ram.bat)
 * Put Start_RamClean.bat in a folder, can be the same one as the one with Clean_Ram.bat but doesnt matter, you can download it [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Start_RamClean.bat)
 * Right click on the Start_RamClean.bat file and click edit. Put in the location of the Clean_Ram.bat file instead of the part that says "C:\FILE DIRECTORY HERE"
 * Open up Task Scheduler in Windows, on the Right side, click "Create Task"
