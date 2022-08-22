@@ -1,5 +1,6 @@
-* Put Clean_Ram.bat in a folder %appdata%/ram_cleaner_rawr is the location I have mine but a folder in C:\ will work to, you can download it [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Clean_Ram.BAT)
-* Put Start_RamClean.bat in a folder, can be the same one as the RamMap but doesn't matter, you can download it [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Start_RamClean.bat)
+* Put Clean_Ram.bat in any folder [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Clean_Ram.BAT)
+* Put Start_RamClean.bat in a folder, can be the same one as the one with Clean_Ram.bat but doesnt matter, you can download it [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Start_RamClean.bat)
+* Right click on the Start_RamClean.bat file and click edit. Put in the location of the Clean_Ram.bat file instead of the part that says "C:\FILE DIRECTORY HERE"
 * Open up Task Scheduler in Windows, on the Right side, click "Create Task"
 * In the General Tab
 1. Choose a name like "Ram Cleaner" 
@@ -7,7 +8,7 @@
 * In the Triggers Tab, press new
 1. Begin Task - On Schedule
 2. In settings - Check Daily. Set to Recur every: 1 day(s)
-3. In Advanced settings - Repeat task every: x Hours - drop-down max's at 1 but you can type in longer durations.
+3. In Advanced settings - Repeat task every: x Hours - dropdown max's at 1 but you can type in longer durations.
 4. Set For a duration of: to Indefinitely, Press OK
 * In the Actions Tab, press new
 1. Set Action: Start a program
