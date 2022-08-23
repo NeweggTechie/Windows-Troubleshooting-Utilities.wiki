@@ -1,3 +1,7 @@
+Download the latest version of the Windows.Utilities.and.Fixes batch file from [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/v12/Windows.Utilities.and.Fixes.Latest.bat) and go into Utilities->RAM Cleaner->Set up ram clean task to set it up automatically
+
+Otherwise follow the instructions below to do it manually
+
 * Put Clean_Ram.bat in any folder, download [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Clean_Ram.bat)
 * Put Start_RamClean.bat in a folder, can be the same one as the one with Clean_Ram.bat but doesnt matter, you can download it [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Start_RamClean.bat)
 * Right click on the Start_RamClean.bat file and click edit. Put in the location of the Clean_Ram.bat file instead of the part that says "C:\FILE DIRECTORY HERE"
