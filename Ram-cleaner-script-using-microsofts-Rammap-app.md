@@ -1,1 +1,0 @@
-Download the batch script from [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/rammap/Ram.Cleaner.bat) and run whenever necessary -this downloads and runs Rammap for you
