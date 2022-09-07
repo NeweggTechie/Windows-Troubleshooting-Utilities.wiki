@@ -1,3 +1,0 @@
-## 1. [Download and extract this zip file to any location](https://github.com/Ryzen5950XT/MagiskOnWSA/releases/download/wsa/WSA-Magisk-GApps_2203.40000.1.0.zip) (Preferably a new folder on your C:/ drive)
-## 2. Open the folder that you extracted the zip to and right click on the install.ps1 file and click "Run with Powershell". 
-## 3. Accept all prompts and follow on screen instructions. Make sure to not send data to microsoft.
