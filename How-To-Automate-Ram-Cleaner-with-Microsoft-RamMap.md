@@ -1,9 +1,5 @@
-NEEDS AN UPDATE FORGIVE THE MESSINES 
 * Put Clean_Ram.bat in any folder, download [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Clean_Ram.bat)
-
-~~* Put Start_RamClean.bat in a folder, can be the same one as the one with Clean_Ram.bat but doesnt matter, you can download it [here](https://github.com/NeweggTechie/Windows-Troubleshooting-Utilities/releases/download/RamMap-Template/Start_RamClean.bat)~~
-
-~~* Right click on the Start_RamClean.bat file and click edit. Put in the location of the Clean_Ram.bat file instead of the part that says "C:\FILE DIRECTORY HERE"~~
+* Run Clean_Ram.bat manually run as admin once so RamMap can be downloaded- click agree to the popup
 * Open up Task Scheduler in Windows, on the Right side, click "Create Task"
 * In the General Tab
 1. Choose a name like "Ram Cleaner" 
